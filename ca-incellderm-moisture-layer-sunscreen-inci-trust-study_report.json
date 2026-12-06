@@ -857,5 +857,9 @@
       ],
       "conclusion": "Le solaire Moisture Layer de RIMAN INCELLDERM démontre une efficacité exceptionnelle pour relever les défis physiologiques du climat canadien, notamment grâce à ses complexes botaniques hydratants et apaisants. Avec un taux Top-2-Box de 86,5 % pour le soulagement de la sensibilité cutanée, il prouve sa proposition de valeur dans des conditions météorologiques difficiles. Cependant, le succès commercial est actuellement entravé par un NPS négatif (-21,0) enraciné dans des problèmes de transparence réglementaire. Les consommateurs canadiens exigent des données cliniques locales vérifiables et un étiquetage INCI clair et accessible pour combler le fossé de confiance. Les recommandations stratégiques incluent la mise en œuvre d'étiquettes « INCI descendant » bilingues, la publication de résultats d'essais spécifiques au Canada et l'exploitation des citations de brevets sur l'emballage pour attirer la démographie instruite et aisée qui favorise l'adoption de soins de la peau premium dans la région."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
